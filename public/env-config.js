@@ -1,0 +1,3 @@
+window._env_ = {
+  REACT_APP_GEMINI_API_KEY: 'AIzaSyBj6993PbZlN0R71TRJaUPNHOOOWZ_N_FU'
+};
