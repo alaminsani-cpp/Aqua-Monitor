@@ -67,7 +67,7 @@ const Dashboard = () => {
   ]);
 
   useEffect(() => {
-    const dataRef = ref(database, 'fishfarm/latest');
+    const dataRef = ref(database, 'fishfarm');
     
     const handleData = (snapshot) => {
       const data = snapshot.val();
